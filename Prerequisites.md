@@ -1,3 +1,4 @@
 * PermissionError: [Errno 13] Failed to open the uinput device: Permission denied
 
-you should add permission to dev/uinput file
+you can add permission to dev/uinput file as: chmod a+rw dev/uinput
+
