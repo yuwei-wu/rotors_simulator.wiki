@@ -1,1 +1,0 @@
-add permission to dev/uinput file
